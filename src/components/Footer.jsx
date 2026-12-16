@@ -14,7 +14,7 @@ function Footer() {
           <FaGithub />
         </a>
         <a
-          href="https://www.linkedin.com/in/raviteja-manthu-64825b264"
+          href="https://www.linkedin.com/in/ravitejamanthu-64825b264"
           target="_blank"
           rel="noreferrer"
           className="text-xl text-slate-300 transition hover:-translate-y-0.5 hover:text-indigo-300"

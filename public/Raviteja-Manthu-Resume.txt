@@ -1,11 +1,41 @@
-Raviteja Manthu
-Full Stack Java Developer
-
+RAVITEJA MANTHU
+Hyderabad, Telangana, India
 Phone: +91 9398556522
 Email: manthuravi2004@gmail.com
-LinkedIn: https://www.linkedin.com/in/raviteja-manthu-64825b264
-GitHub: https://github.com/raviteja_manthu
+LinkedIn: https://www.linkedin.com/in/ravitejamanthu-64825b264
+GitHub: https://github.com/ravitejamanthu
+Portfolio: https://ravitejamanthu.github.io/Portfolio/
 
-Summary:
-Full Stack Java Developer with hands-on experience in Java, Spring Boot, React.js, and REST API development.
-Skilled in building scalable web applications and integrating frontend and backend systems.
+PROFESSIONAL SUMMARY
+Computer Science and Engineering graduate (2025) with skills in Python and SQL, currently training in data engineering. Built projects in deep learning and database-backed web applications, and led a four-member project team. Seeking to apply these skills to data and analytics consulting.
+
+TECHNICAL SKILLS
+Programming Languages: Python, SQL, JavaScript
+SQL: SELECT, WHERE, ORDER BY, GROUP BY, HAVING, joins, subqueries, aggregate functions, window functions
+Databases: Microsoft SQL Server, MySQL, Oracle SQL (basics)
+AI Fundamentals: Artificial intelligence, machine learning basics, deep learning basics, generative AI fundamentals, large language models (LLMs)
+Web Technologies: HTML, CSS, REST APIs
+Tools: PyCharm, MySQL Workbench, Git, GitHub, Postman
+
+PROJECTS
+Bone Fracture Detection and Classification Using Deep Learning | Python, YOLOv5, PyTorch, OpenCV, Django, MySQL
+- Served as team lead, coordinating project activities with a four-member team; co-authored a related research paper.
+- Developed an AI application to identify and classify bone fractures from X-ray images using YOLOv5 and OpenCV.
+- Contributed to application development, image processing, database integration and system testing.
+
+On-Road Vehicle Help Assistance (Breakdown Buddy) | Python Flask, MySQL, HTML, CSS
+- Developed a web-based vehicle breakdown assistance application using Flask and MySQL.
+
+TRAINING
+Data Engineering Training | Sri Sathya Sai Skill Development Programme | November 1, 2026–Present
+- Currently learning Python programming and SQL concepts, with practical exercises in database creation, table management and SQL queries.
+
+EDUCATION
+B.Tech, Computer Science and Engineering | Nalla Malla Reddy Engineering College, JNTU Hyderabad | 2021–2025 | CGPA: 7.92/10
+Intermediate (MPC) | Sri Venkateshwara Junior College, Karimnagar | 2019–2021 | 95%
+
+PUBLICATION
+Co-authored “Bone Fracture Detection System,” published in the Journal of Neonatal Surgery, Volume 14, Issue 14s (2025).
+
+LANGUAGES
+Telugu (advanced), English (advanced), Hindi (basic)

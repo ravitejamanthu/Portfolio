@@ -15,13 +15,13 @@ function Hero() {
           transition={{ duration: 0.7 }}
         >
           <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-300">
-            Full Stack Java Developer
+            Python, SQL and Data Engineering Trainee
           </p>
           <h1 className="text-4xl font-extrabold leading-tight md:text-6xl">
             <span className="text-gradient">Raviteja Manthu</span>
           </h1>
           <p className="mt-5 max-w-xl text-base text-slate-600 dark:text-slate-300 md:text-lg">
-            Building scalable web applications using Java, Spring Boot, and React
+            CSE graduate building a foundation in data engineering, analytics and AI applications
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="#projects" className="btn-gradient hover-glow">
@@ -41,17 +41,17 @@ function Hero() {
         >
           <div className="mb-6 flex justify-center">
             <img
-  src={`${import.meta.env.BASE_URL}profile.png`}
-  alt="Raviteja Manthu profile"
-  className="h-44 w-44 rounded-2xl border border-indigo-300/60 object-cover shadow-lg shadow-indigo-400/20 dark:border-indigo-400/40"
-/>
+              src={`${import.meta.env.BASE_URL}profile.png`}
+              alt="Raviteja Manthu profile"
+              className="h-44 w-44 rounded-2xl border border-indigo-300/60 object-cover shadow-lg shadow-indigo-400/20 dark:border-indigo-400/40"
+            />
           </div>
           <p className="text-lg font-semibold text-slate-900 dark:text-white">Professional Focus</p>
           <ul className="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-            <li>- Java and Spring Boot backend architecture</li>
-            <li>- React.js based responsive frontend development</li>
-            <li>- Secure authentication and REST API integration</li>
-            <li>- Performance-focused full-stack implementation</li>
+            <li>- Python programming and SQL</li>
+            <li>- Data engineering training and database practice</li>
+            <li>- Deep learning and image processing applications</li>
+            <li>- Team leadership and research collaboration</li>
           </ul>
         </motion.div>
       </div>

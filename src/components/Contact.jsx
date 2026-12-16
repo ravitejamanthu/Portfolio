@@ -30,7 +30,7 @@ function Contact() {
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://www.linkedin.com/in/raviteja-manthu-64825b264"
+                href="https://www.linkedin.com/in/ravitejamanthu-64825b264"
                 className="transition hover:text-indigo-600 dark:hover:text-indigo-300"
               >
                 LinkedIn Profile

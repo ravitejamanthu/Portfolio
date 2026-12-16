@@ -2,14 +2,13 @@ import {
   FaCss3Alt,
   FaDatabase,
   FaGitAlt,
+  FaGithub,
   FaHtml5,
-  FaJava,
   FaJs,
   FaPython,
-  FaReact,
   FaTools
 } from "react-icons/fa";
-import { SiMysql, SiPostman, SiSpringboot } from "react-icons/si";
+import { SiMysql, SiPostman } from "react-icons/si";
 
 export const navLinks = [
   { name: "Home", href: "#home" },
@@ -21,60 +20,74 @@ export const navLinks = [
 
 export const skills = [
   {
-    category: "Programming",
+    category: "Programming Languages",
     items: [
-      { name: "Java", icon: FaJava },
-      { name: "Python", icon: FaPython }
+      { name: "Python", icon: FaPython },
+      { name: "SQL", icon: FaDatabase },
+      { name: "JavaScript", icon: FaJs }
     ]
   },
   {
-    category: "Frontend",
+    category: "SQL",
     items: [
-      { name: "React.js", icon: FaReact },
-      { name: "JavaScript", icon: FaJs },
-      { name: "HTML", icon: FaHtml5 },
-      { name: "CSS", icon: FaCss3Alt }
+      { name: "SELECT, WHERE and ORDER BY", icon: FaDatabase },
+      { name: "Grouping and HAVING", icon: FaDatabase },
+      { name: "Joins and subqueries", icon: FaDatabase },
+      { name: "Aggregate functions", icon: FaDatabase },
+      { name: "Window functions", icon: FaDatabase }
     ]
   },
   {
-    category: "Backend",
+    category: "Databases",
     items: [
-      { name: "Spring Boot", icon: SiSpringboot },
-      { name: "REST APIs", icon: FaDatabase }
-    ]
-  },
-  {
-    category: "Database",
-    items: [
+      { name: "Microsoft SQL Server", icon: FaDatabase },
       { name: "MySQL", icon: SiMysql },
-      { name: "Oracle", icon: FaDatabase }
+      { name: "Oracle SQL (basics)", icon: FaDatabase }
+    ]
+  },
+  {
+    category: "AI Fundamentals",
+    items: [
+      { name: "AI and machine learning basics", icon: FaTools },
+      { name: "Deep learning basics", icon: FaTools },
+      { name: "Generative AI and LLMs", icon: FaTools }
+    ]
+  },
+  {
+    category: "Web Technologies",
+    items: [
+      { name: "HTML", icon: FaHtml5 },
+      { name: "CSS", icon: FaCss3Alt },
+      { name: "REST APIs", icon: FaDatabase }
     ]
   },
   {
     category: "Tools",
     items: [
+      { name: "PyCharm", icon: FaTools },
+      { name: "MySQL Workbench", icon: FaDatabase },
       { name: "Git", icon: FaGitAlt },
-      { name: "Postman", icon: SiPostman },
-      { name: "Maven", icon: FaTools }
+      { name: "GitHub", icon: FaGithub },
+      { name: "Postman", icon: SiPostman }
     ]
   }
 ];
 
 export const projects = [
   {
-    title: "Task Manager Application",
+    title: "Bone Fracture Detection and Classification Using Deep Learning",
     description:
-      "A full-stack productivity app built with Spring Boot and React featuring JWT-based login and complete task CRUD workflows.",
-    tech: ["Spring Boot", "React.js", "JWT", "REST API", "MySQL"],
-    github: "https://www.github.com/ravitejamanthu",
+      "An application that identifies and classifies bone fractures in X-ray images using YOLOv5 and OpenCV. Served as team lead for a four-member team and co-authored a related research paper.",
+    tech: ["Python", "YOLOv5", "PyTorch", "OpenCV", "Django", "MySQL"],
+    github: "https://github.com/ravitejamanthu/BoneFracture",
     demo: ""
   },
   {
-    title: "Bone Fracture Detection System",
+    title: "On-Road Vehicle Help Assistance (Breakdown Buddy)",
     description:
-      "An AI-driven web solution using YOLOv5 and Django to detect fractures from X-ray images and provide prediction insights.",
-    tech: ["Python", "YOLOv5", "Django", "Deep Learning"],
-    github: "https://www.github.com/ravitejamanthu",
+      "A web-based vehicle breakdown assistance application built with Flask and MySQL.",
+    tech: ["Python", "Flask", "MySQL", "HTML", "CSS"],
+    github: "https://github.com/ravitejamanthu/BreakDown-Buddy",
     demo: ""
   }
 ];

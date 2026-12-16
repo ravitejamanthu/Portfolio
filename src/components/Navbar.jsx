@@ -43,7 +43,7 @@ function Navbar({ darkMode, onToggleTheme, mobileOpen, onToggleMobile }) {
             <FaGithub />
           </a>
           <a
-            href="https://www.linkedin.com/in/raviteja-manthu-64825b264"
+            href="https://www.linkedin.com/in/ravitejamanthu-64825b264"
             target="_blank"
             rel="noreferrer"
             className="rounded-full p-1 text-xl text-slate-700 transition hover:-translate-y-0.5 hover:text-indigo-600 dark:text-slate-200 dark:hover:text-indigo-300"
@@ -97,7 +97,7 @@ function Navbar({ darkMode, onToggleTheme, mobileOpen, onToggleMobile }) {
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/raviteja-manthu-64825b264"
+              href="https://www.linkedin.com/in/ravitejamanthu-64825b264"
               target="_blank"
               rel="noreferrer"
               className="text-lg text-slate-700 dark:text-slate-200"
